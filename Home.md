@@ -11,7 +11,7 @@ SmartPutty for windows platform provides rock-solid terminal emulation for compu
 1. Reload session:
  If current session tab encount some network problem, you can reload session. It will reconnect to dest host. 
 1. Clone session:
- If you are suppose to open more than one tabs to a certain host, just clone session tab. 
+ If you are suppose to open more than one tabs to a certain host, just clone session tab. <p>
 ![](https://github.com/ericmore/SmartPutty/blob/master/doc/image/image006.jpg)
 
 ### Drag file between remote and local machine
