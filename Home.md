@@ -7,7 +7,7 @@ SmartPutty for windows platform provides rock-solid terminal emulation for compu
 
 
 ### You can create/edit/delete remote session information
-![](https://github.com/ericmore/SmartPutty/blob/master/doc/image/image004.jpg)
+![](https://github.com/ericmore/SmartPutty/raw/master/doc/image/image004.jpg)
 
 ### Open/Load SSH sessions
 1. Reload session:
