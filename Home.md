@@ -3,8 +3,7 @@ SmartPutty for windows platform provides rock-solid terminal emulation for compu
 </p>
 ### Main Screen
 
-![image](https://drive.google.com/uc?export=view&id=1_narOeXBAiyzriB9ls3M1iZKkFLz50tQ)
-
+![homescreen](https://user-images.githubusercontent.com/5425276/95345562-7057b680-08ed-11eb-870f-b72e2c504d0a.jpg)
 
 ### You can create/edit/delete remote session information
 ![](https://github.com/ericmore/SmartPutty/raw/master/doc/image/image004.jpg)
