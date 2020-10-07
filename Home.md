@@ -2,7 +2,7 @@
 SmartPutty for windows platform provides rock-solid terminal emulation for computing professionals, raising productivity with advanced session management and a host of ways to save time and streamline repetitive tasks. SmartPutty provides secure remote access, file transfer, VNC access, Microsoft Remote Desktop
 </p>
 ### Main Screen
-![](https://github.com/ericmore/SmartPutty/blob/master/doc/image/image001.jpg)
+![](https://drive.google.com/file/d/1_narOeXBAiyzriB9ls3M1iZKkFLz50tQ/view?usp=sharing)
 
 ### You can create/edit/delete remote session information
 ![](https://github.com/ericmore/SmartPutty/blob/master/doc/image/image004.jpg)
